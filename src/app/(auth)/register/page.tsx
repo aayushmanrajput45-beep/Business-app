@@ -54,7 +54,7 @@ export default function RegisterPage() {
             <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
               <Zap className="w-6 h-6 text-primary-foreground" />
             </div>
-            <span className="font-bold text-2xl">BusinessOS</span>
+            <span className="font-bold text-2xl">Business OS</span>
           </Link>
         </div>
 

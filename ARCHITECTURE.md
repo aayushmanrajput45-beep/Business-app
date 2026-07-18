@@ -2,7 +2,7 @@
 
 ## System Overview
 
-BusinessOS follows a modern full-stack architecture using Next.js App Router with server and client components.
+Business OS follows a modern full-stack architecture using Next.js App Router with server and client components.
 
 ```
 ┌─────────────────────────────────────────────────┐

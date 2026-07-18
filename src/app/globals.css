@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* BusinessOS Design Token System */
+/* Business OS Design Token System */
 @custom-variant dark (&:is(.dark *));
 
 @theme {
