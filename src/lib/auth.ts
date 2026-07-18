@@ -1,14 +1,11 @@
 import { createClient } from "@/lib/supabase/client"
 import type { Profile, Business, BusinessMember, UserRole } from "@/types"
 
-/** Whether Supabase credentials are present and not common placeholder values. */
+/** Whether Supabase credentials are present and the URL is valid. */
 export function isSupabaseConfigured() {
-  const values = [process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY]
-  return values.every((value) => {
-    if (!value?.trim()) return false
-    const normalized = value.trim().toLowerCase()
-    return normalized !== "undefined" && normalized !== "null" && !normalized.includes("placeholder") && !normalized.includes("your-project") && !normalized.includes("your_supabase")
-  })
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+  return !!(url && key && url.startsWith("http"))
 }
 
 const notConfigured = () => new Error("Supabase is not configured. Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY.")
