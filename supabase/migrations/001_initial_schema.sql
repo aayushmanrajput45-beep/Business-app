@@ -1,4 +1,4 @@
--- BusinessOS Database Schema
+-- Business OS Database Schema
 -- Multi-tenant SaaS with Row Level Security
 -- Run this migration in your Supabase SQL editor
 
