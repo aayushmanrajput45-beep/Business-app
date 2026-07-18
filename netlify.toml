@@ -4,6 +4,12 @@
 
 [build.environment]
   NODE_VERSION = "20"
+  NEXT_RUNTIME = "nodejs"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Disable edge functions for middleware to avoid crashes
+[functions]
+  node_bundler = "esbuild"
+  included_files = [".next/server/**"]
