@@ -1,10 +1,10 @@
-# BusinessOS
+# Business OS
 
 Professional multi-tenant business management SaaS platform.
 
 ## Overview
 
-BusinessOS is a comprehensive business management platform designed for various business categories including service businesses, agencies, retail, construction, education, manufacturing, and more. It provides CRM, invoicing, payments, project management, task tracking, and team collaboration in a single unified application.
+Business OS is a comprehensive business management platform designed for various business categories including service businesses, agencies, retail, construction, education, manufacturing, and more. It provides CRM, invoicing, payments, project management, task tracking, and team collaboration in a single unified application.
 
 ## Technology Stack
 

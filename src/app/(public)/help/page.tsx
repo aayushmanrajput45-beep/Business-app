@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Book, MessageCircle, Video, Mail, Search } from "lucide-react"
 
 const helpCategories = [
-  { icon: Book, title: "Getting Started", description: "Learn the basics of setting up your workspace and navigating BusinessOS." },
+  { icon: Book, title: "Getting Started", description: "Learn the basics of setting up your workspace and navigating Business OS." },
   { icon: MessageCircle, title: "CRM & Leads", description: "Managing leads, customers, and your sales pipeline." },
   { icon: Video, title: "Invoicing", description: "Creating quotations, invoices, and recording payments." },
   { icon: Mail, title: "Team & Settings", description: "Managing team members, roles, and business settings." },
@@ -23,7 +23,7 @@ export default function HelpPage() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
         <div className="container flex h-16 items-center justify-between">
-          <Link href="/" className="font-bold text-xl">BusinessOS</Link>
+          <Link href="/" className="font-bold text-xl">Business OS</Link>
           <Button size="sm" asChild><Link href="/register">Start Free</Link></Button>
         </div>
       </header>

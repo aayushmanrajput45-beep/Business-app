@@ -102,7 +102,7 @@ const faqs = [
   },
   {
     q: "Can I use it for multiple business types?",
-    a: "Absolutely. BusinessOS adapts to your business category with personalized labels, pipeline stages, and workflows.",
+    a: "Absolutely. Business OS adapts to your business category with personalized labels, pipeline stages, and workflows.",
   },
   {
     q: "Is my data secure?",
@@ -114,7 +114,7 @@ const faqs = [
   },
   {
     q: "Does it work on mobile?",
-    a: "BusinessOS is fully responsive and works beautifully on desktop, tablet, and mobile devices.",
+    a: "Business OS is fully responsive and works beautifully on desktop, tablet, and mobile devices.",
   },
 ]
 
@@ -158,7 +158,7 @@ export default function HomePage() {
             <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
               <Zap className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="font-bold text-xl">BusinessOS</span>
+            <span className="font-bold text-xl">Business OS</span>
           </Link>
           <nav className="hidden md:flex items-center space-x-6">
             <Link href="/features" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Features</Link>
@@ -225,7 +225,7 @@ export default function HomePage() {
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">Everything You Need to Run Your Business</h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-                From first lead to final payment, BusinessOS covers every aspect of your business operations.
+                From first lead to final payment, Business OS covers every aspect of your business operations.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -371,7 +371,7 @@ export default function HomePage() {
           <div className="container text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Transform Your Business?</h2>
             <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
-              Join thousands of businesses managing their operations with BusinessOS. Start your free account today.
+              Join thousands of businesses managing their operations with Business OS. Start your free account today.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button size="lg" asChild>
@@ -396,7 +396,7 @@ export default function HomePage() {
                 <div className="w-7 h-7 rounded-lg bg-primary flex items-center justify-center">
                   <Zap className="w-4 h-4 text-primary-foreground" />
                 </div>
-                <span className="font-bold">BusinessOS</span>
+                <span className="font-bold">Business OS</span>
               </div>
               <p className="text-sm text-muted-foreground">
                 Professional business management for modern businesses.
@@ -428,7 +428,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="border-t pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p className="text-sm text-muted-foreground">© 2024 BusinessOS. All rights reserved.</p>
+            <p className="text-sm text-muted-foreground">© 2024 Business OS. All rights reserved.</p>
             <div className="flex items-center gap-4">
               <Globe className="w-4 h-4 text-muted-foreground" />
               <Clock className="w-4 h-4 text-muted-foreground" />

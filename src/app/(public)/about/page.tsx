@@ -7,7 +7,7 @@ export default function AboutPage() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
         <div className="container flex h-16 items-center justify-between">
-          <Link href="/" className="font-bold text-xl">BusinessOS</Link>
+          <Link href="/" className="font-bold text-xl">Business OS</Link>
           <div className="flex items-center gap-3">
             <Button variant="ghost" size="sm" asChild><Link href="/login">Sign In</Link></Button>
             <Button size="sm" asChild><Link href="/register">Start Free</Link></Button>
@@ -16,10 +16,10 @@ export default function AboutPage() {
       </header>
 
       <main className="container py-20 max-w-3xl">
-        <h1 className="text-4xl font-bold mb-6">About BusinessOS</h1>
+        <h1 className="text-4xl font-bold mb-6">About Business OS</h1>
         <div className="prose prose-lg space-y-6">
           <p className="text-muted-foreground">
-            BusinessOS is a professional business management platform designed for businesses of all types and sizes. 
+            Business OS is a professional business management platform designed for businesses of all types and sizes. 
             We believe every business deserves access to powerful tools for managing customers, invoices, projects, and team collaboration — without the complexity or cost of enterprise software.
           </p>
 

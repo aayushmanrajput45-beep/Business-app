@@ -11,7 +11,7 @@ export default function DemoPage() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
         <div className="container flex h-16 items-center justify-between">
-          <Link href="/" className="font-bold text-xl">BusinessOS</Link>
+          <Link href="/" className="font-bold text-xl">Business OS</Link>
           <div className="flex items-center gap-3">
             <Button variant="ghost" size="sm" asChild><Link href="/login">Sign In</Link></Button>
             <Button size="sm" asChild><Link href="/register">Start Free</Link></Button>
@@ -22,9 +22,9 @@ export default function DemoPage() {
       <main className="container py-20">
         <div className="text-center mb-8">
           <Badge variant="warning" className="mb-4 gap-1"><AlertCircle className="w-3 h-3" /> Demo Mode</Badge>
-          <h1 className="text-4xl font-bold mb-4">Explore BusinessOS</h1>
+          <h1 className="text-4xl font-bold mb-4">Explore Business OS</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-            See how BusinessOS works with a pre-populated demo workspace. All data is sample data for demonstration.
+            See how Business OS works with a pre-populated demo workspace. All data is sample data for demonstration.
           </p>
           <Button size="lg" asChild>
             <Link href="/app/dashboard">
