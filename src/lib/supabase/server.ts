@@ -1,19 +1,12 @@
 import { createServerClient } from "@supabase/ssr"
 import { cookies } from "next/headers"
 
-function isPlaceholder(value: string | undefined) {
-  if (!value?.trim()) return true
-  const normalized = value.trim().toLowerCase()
-  return normalized === "undefined" || normalized === "null" || normalized.includes("placeholder") || normalized.includes("your-project") || normalized.includes("your_supabase")
-}
-
 export async function createClient() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-  if (isPlaceholder(url) || isPlaceholder(key)) {
+  if (!url || !key || !url.startsWith("http")) {
     throw new Error("Supabase is not configured. Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY.")
   }
-  if (!url || !key) throw new Error("Supabase is not configured. Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY.")
   const cookieStore = await cookies()
   return createServerClient(url, key, {
     cookies: {
