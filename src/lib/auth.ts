@@ -1,7 +1,20 @@
 import { createClient } from "@/lib/supabase/client"
 import type { Profile, Business, BusinessMember, UserRole } from "@/types"
 
+/** Whether Supabase credentials are present and not common placeholder values. */
+export function isSupabaseConfigured() {
+  const values = [process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY]
+  return values.every((value) => {
+    if (!value?.trim()) return false
+    const normalized = value.trim().toLowerCase()
+    return normalized !== "undefined" && normalized !== "null" && !normalized.includes("placeholder") && !normalized.includes("your-project") && !normalized.includes("your_supabase")
+  })
+}
+
+const notConfigured = () => new Error("Supabase is not configured. Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY.")
+
 export async function signUp(email: string, password: string, fullName: string) {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase.auth.signUp({
     email,
@@ -14,6 +27,7 @@ export async function signUp(email: string, password: string, fullName: string) 
 }
 
 export async function signIn(email: string, password: string) {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase.auth.signInWithPassword({
     email,
@@ -23,12 +37,14 @@ export async function signIn(email: string, password: string) {
 }
 
 export async function signOut() {
+  if (!isSupabaseConfigured()) return { error: notConfigured() }
   const supabase = createClient()
   const { error } = await supabase.auth.signOut()
   return { error }
 }
 
 export async function resetPassword(email: string) {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase.auth.resetPasswordForEmail(email, {
     redirectTo: `${window.location.origin}/reset-password`,
@@ -37,6 +53,7 @@ export async function resetPassword(email: string) {
 }
 
 export async function updatePassword(newPassword: string) {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase.auth.updateUser({
     password: newPassword,
@@ -45,12 +62,14 @@ export async function updatePassword(newPassword: string) {
 }
 
 export async function getCurrentUser() {
+  if (!isSupabaseConfigured()) return { user: null, error: notConfigured() }
   const supabase = createClient()
   const { data: { user }, error } = await supabase.auth.getUser()
   return { user, error }
 }
 
 export async function getProfile(userId: string): Promise<Profile | null> {
+  if (!isSupabaseConfigured()) return null
   const supabase = createClient()
   const { data, error } = await supabase
     .from("profiles")
@@ -65,6 +84,7 @@ export async function createBusiness(
   userId: string,
   businessData: Partial<Business>
 ): Promise<{ data: Business | null; error: unknown }> {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase
     .from("businesses")
@@ -88,6 +108,7 @@ export async function createBusiness(
 }
 
 export async function getUserBusinesses(userId: string) {
+  if (!isSupabaseConfigured()) return { businesses: [], error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase
     .from("business_members")
@@ -100,6 +121,7 @@ export async function getUserBusinesses(userId: string) {
 }
 
 export async function updateBusiness(businessId: string, updates: Partial<Business>) {
+  if (!isSupabaseConfigured()) return { data: null, error: notConfigured() }
   const supabase = createClient()
   const { data, error } = await supabase
     .from("businesses")

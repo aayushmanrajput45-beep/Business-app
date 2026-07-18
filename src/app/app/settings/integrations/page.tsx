@@ -61,7 +61,7 @@ export default function SettingsIntegrationsPage() {
         <h1 className="text-2xl font-bold flex items-center gap-2">
           <Plug className="w-6 h-6" /> Integrations
         </h1>
-        <p className="text-muted-foreground">Connect BusinessOS with your favourite tools.</p>
+        <p className="text-muted-foreground">Connect Business OS with your favourite tools.</p>
       </div>
 
       <div className="p-4 rounded-lg bg-blue-50 border border-blue-100 flex items-start gap-3">

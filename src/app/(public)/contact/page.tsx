@@ -21,7 +21,7 @@ export default function ContactPage() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
         <div className="container flex h-16 items-center justify-between">
-          <Link href="/" className="font-bold text-xl">BusinessOS</Link>
+          <Link href="/" className="font-bold text-xl">Business OS</Link>
           <Button size="sm" asChild><Link href="/register">Start Free</Link></Button>
         </div>
       </header>
