@@ -18,7 +18,7 @@ export default function BusinessCategoriesPage() {
     <div className="min-h-screen">
       <header className="sticky top-0 z-50 border-b bg-background/80 backdrop-blur-sm">
         <div className="container flex h-16 items-center justify-between">
-          <Link href="/" className="font-bold text-xl">BusinessOS</Link>
+          <Link href="/" className="font-bold text-xl">Business OS</Link>
           <nav className="hidden md:flex items-center gap-6">
             <Link href="/features" className="text-sm text-muted-foreground hover:text-foreground">Features</Link>
             <Link href="/pricing" className="text-sm text-muted-foreground hover:text-foreground">Pricing</Link>
@@ -32,7 +32,7 @@ export default function BusinessCategoriesPage() {
         <div className="text-center mb-16">
           <h1 className="text-4xl font-bold mb-4">Business Categories</h1>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            BusinessOS adapts to your industry with personalized pipeline stages, labels, templates, and terminology.
+            Business OS adapts to your industry with personalized pipeline stages, labels, templates, and terminology.
           </p>
         </div>
 

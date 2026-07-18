@@ -1,5 +1,5 @@
 // ============================================================
-// BusinessOS - Core Type Definitions
+// Business OS - Core Type Definitions
 // ============================================================
 
 // Business Categories

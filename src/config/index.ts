@@ -1,6 +1,6 @@
 import { type BusinessCategory } from "@/types"
 
-export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "BusinessOS"
+export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Business OS"
 export const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"
 export const DEMO_MODE = process.env.NEXT_PUBLIC_DEMO_MODE === "true"
 export const MAX_FILE_SIZE_MB = parseInt(process.env.MAX_FILE_SIZE_MB || "10")
